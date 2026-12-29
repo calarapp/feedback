@@ -1,0 +1,33 @@
+name: Report a problem
+description: Something in Calar isn't working the way it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. **This report is public**, so please leave out license keys, email addresses and private work details, including in screenshots.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Tell us what you saw and what you expected instead. You can drag in a screenshot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we make it happen again?
+      description: If you're not sure, tell us what you were doing at the time.
+  - type: textarea
+    id: details
+    attributes:
+      label: App and Mac details
+      description: Reports started from Calar fill this in for you.
+      placeholder: |
+        Calar version:
+        macOS version:
+        Mac model:
+        Number of displays:
+        Scene:
+    validations:
+      required: true

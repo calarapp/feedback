@@ -1,0 +1,20 @@
+name: Suggest an idea
+description: Something you wish Calar could do.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your idea. **This post is public**, so please leave out anything private.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What would you like to be able to do?
+      description: Tell us about the situation or what's getting in your way.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How do you imagine it working?
+      description: Optional. Rough ideas and links to examples are welcome.
